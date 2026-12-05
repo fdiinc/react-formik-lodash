@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "@material-ui/core": "^4.1.0",
-    "eslint": "^5.16.0",
+    "eslint": "^10.16.0",
     "esnext": "^3.3.1",
     "flattenjs": "^1.0.4",
     "formik": "^1.5.7",
